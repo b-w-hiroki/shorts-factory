@@ -47,6 +47,8 @@ GitHub Pages を有効化すれば、そのままWebで公開できます。
 - 公開用の素材確認：`node scripts/check-character.cjs --release`。元絵に照らして確認した使用許可済みPNGを `production/assets/birdman-a.png` に置き、同じPRで `status: verified` と `master.path`・`master.sha256` を登録します。未登録、欠落、差し替えは非ゼロ終了です。
 - 検査は台帳とローカルの素材バイトのみを確認します。人が元絵との一致・使用権・実際に書き出した動画の冒頭／発見／末尾とスマホでの視認性を別途レビューします。公開実行やダッシュボードには接続しません。
 
+『赤いポスト』の素材分離・再制作手順は[制作カード](production/scenes/osanpo-red-post.md)を参照してください。
+
 ## 検証
 
 `node --test test/*.test.cjs` で API キーの非永続化とデモ表示の契約を確認します。実 API・SNS 投稿・商品情報の正確性はこの検査の対象外です。
