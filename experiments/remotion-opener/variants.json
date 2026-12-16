@@ -1,0 +1,17 @@
+[
+  {
+    "id": "one-square",
+    "headline": "あと1マス。",
+    "subline": "赤いポストはどこ？"
+  },
+  {
+    "id": "spot-it",
+    "headline": "赤いポスト、どこ？",
+    "subline": "見つけたら、あと1マス。"
+  },
+  {
+    "id": "ordinary-road",
+    "headline": "この道で、ビンゴ。",
+    "subline": "残りは赤いポストだけ。"
+  }
+]
