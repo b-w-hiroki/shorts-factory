@@ -41,13 +41,14 @@ GitHub Pages を有効化すれば、そのままWebで公開できます。
 
 ## キャラクター素材の確認（映像制作時のみ）
 
-バードマンAを使用するShortsでは、[素材台帳](production/character.json)で元絵と仮素材を区別します。現在、正式素材の登録は保留です。別案・作り直した絵・仮キャラで上書きしません。
+[素材台帳](production/character.json)は、確認済みの元絵と仮素材を区別するためのひな形です。公開リポジトリの台帳は未登録のまま保ち、元絵や私的な制作資料を同梱しません。
 
-- 試作：`node scripts/check-character.cjs --preview`。仮素材が使えるのは試作のみで、「仮キャラ」と表示します。
-- 公開用の素材確認：`node scripts/check-character.cjs --release`。元絵に照らして確認した使用許可済みPNGを `production/assets/birdman-a.png` に置き、同じPRで `status: verified` と `master.path`・`master.sha256` を登録します。未登録、欠落、差し替えは非ゼロ終了です。
-- 検査は台帳とローカルの素材バイトのみを確認します。人が元絵との一致・使用権・実際に書き出した動画の冒頭／発見／末尾とスマホでの視認性を別途レビューします。公開実行やダッシュボードには接続しません。
+- 試作：`node scripts/check-character.cjs --preview`。仮素材を使う場合は試作に限り、「仮キャラ」と明記します。
+- 公開候補の素材確認：権限のある人が**非共有のローカル作業コピー**で、承認済みの元絵PNGを `production/assets/birdman-a.png` に置き、ローカルの台帳だけに `status: verified`、`master.path`、`master.sha256` を記入します。そのコピーで `node scripts/check-character.cjs --release` を実行します。未登録、欠落、差し替えは非ゼロ終了です。
+- **非公開の元絵PNGと記入済み台帳はローカル専用です。** Gitへの追加・コミット・プッシュ、PRへの添付、共有や公開をしません。コミットや共有が必要な別作業に、このローカル作業コピーを使い回さないでください。このPRに素材や記入済み台帳は含みません。
+- 検査が通っても、素材の使用権・出力された動画・公開の可否は別に人が確認します。公開操作やダッシュボードには接続しません。
 
-『赤いポスト』の素材分離・再制作手順は[制作カード](production/scenes/osanpo-red-post.md)を参照してください。
+素材の分離と動画の確認項目は[制作カード](production/scenes/osanpo-red-post.md)を参照してください。
 
 ## 検証
 
